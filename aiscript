@@ -1,0 +1,17 @@
+Hi, my name is Brenton Gildner, and I’ve been using our AI chat tool to help build tools that support our air monitoring program and assist with Technical Systems Audits, or TSAs.
+
+These audits are crucial for ensuring that environmental monitoring programs are being run properly so that the resulting air quality data are accurate, reliable, and defensible for regulatory and scientific use.
+
+As part of these audits, we look at air monitoring data that is uploaded to EPA’s Air Quality System, or AQS. This database stores raw data from thousands of monitors across the country, with hourly and quality data for pollutants like ozone, particulate matter, and others used to determine compliance with National Ambient Air Quality Standards.
+
+It is a LOT of data. When downloaded, it’s thousands of pages of text that are extremely hard to make useful, as you can see here. (show the old way here) Handling such a large volume of data can be overwhelming and risks overlooking key issues. To turn this into something manageable, I wanted to create a tool using R, which is a programming language used for statistics, data analysis, and visualizations. But since I’m new to coding, I turned to our AI chat tool for help.
+
+The AI tool completely changed the process. It helped me write R code, troubleshoot errors, and find better ways to visualize results. By explaining how my data was formatted and what kind of outputs I wanted, the AI could generate code snippets that I could combine into a working tool. If something wasn’t quite right, I could ask for modifications until it matched my needs. This probably cut my programming time by over 90%.
+
+The tool I built creates hourly heatmaps, quality-check graphs, and summary pages for every monitor in a state’s network. These visuals make it easy to identify trends, data gaps, or equipment issues quickly. (show examples of visuals here)
+
+This innovation has transformed our audit preparations. In the past, we often sampled monitors somewhat randomly, which meant we could miss important issues. With this tool we can focus our efforts on monitors that show signs of concern, saving time and providing a more complete picture of air quality. It has dramatically reduced the time we spend preparing for TSAs.
+
+The real impact is how it supports cooperative federalism. While states manage their air monitoring networks, we offer oversight and support. By providing clearer insights into their data, we’re working side by side to improve data quality and strengthen monitoring networks. That means more reliable air quality information for the public, and ultimately better protection of public health. (show simple map or “EPA + states” graphic here)
+
+Thanks to the AI chat tool, I’ve been able to spend less time struggling with coding and more time focusing on the mission: supporting states, improving data quality, and leading efforts to protect public health and the environment.
